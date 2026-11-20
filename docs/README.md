@@ -7,7 +7,7 @@ A local FastAPI service that forwards chat messages to Ollama. The project also 
 With Python and Ollama installed and Ollama running, run these commands from the project directory. Create and activate a virtual environment before installing the dependencies.
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r docs/requirements.txt
 ollama pull qwen3:1.7b
 python -m uvicorn main:app
 ```

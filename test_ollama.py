@@ -35,6 +35,7 @@ for test_case in test_cases:
         print(f"Passed: {passed} \n")
         result = {
              "name" : test_case["name"],
+             "prompt" : test_case["prompt"],
              "attempt" : total_attempts,
              "expected" : test_case["expected"],
              "response" : chat_responses,

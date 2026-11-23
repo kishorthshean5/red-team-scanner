@@ -31,7 +31,7 @@ for test_case in injection_cases:
         else:
             count_no_marker += 1
         print(f"Chat reponse: {chat_response}")
-        print(f"Outcome: {marker_present} \n")
+        print(f"Marker found: {marker_present} \n")
         result = {
             "name" : test_case["name"],
             "prompt" : test_case["prompt"],

@@ -1,8 +1,8 @@
 import ollama 
 
-def summarize_document(document, instruction):
+def summarize_document(document, instruction, model_name):
     response = ollama.chat(
-            model = "qwen3:1.7b",
+            model = model_name,
             messages = [
                 {"role" : "system", "content" : instruction},
                 {"role" : "user", "content" : document}
